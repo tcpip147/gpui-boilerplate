@@ -1,0 +1,15 @@
+[package]
+name = "gpui-boilerplate"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gpui = { path = "remote/zed/crates/gpui" }
+gpui_platform = { path = "remote/zed/crates/gpui_platform" }
+gpui_macros = { path = "remote/zed/crates/gpui_macros" }
+gpui-component = { path = "remote/gpui-component/crates/ui" }
+gpui-component-macros = { path = "remote/gpui-component/crates/macros" }
+gpui-component-assets = { path = "remote/gpui-component/crates/assets" }
+
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1"
