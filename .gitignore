@@ -1,2 +1,5 @@
 /target
 /remote
+/patch/target
+
+/state.json

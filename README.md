@@ -9,11 +9,11 @@ A custom high-performance application built on top of the **Zed** editor framewo
 * **Rust**: Latest stable toolchain (`cargo`, `rustc`)
 * **Git**: For fetching dependencies
 
-### Windows Setup
+### Build
 
 ```shell
 git clone https://github.com/tcpip147/gpui-boilerplate.git
 cd gpui-boilerplate
-
-patch.ps1
+cargo run --manifest-path ./patch/Cargo.toml
+cargo run
 ```
